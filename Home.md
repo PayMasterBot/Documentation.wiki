@@ -2,3 +2,5 @@
 Ниже представлены ссылки на ключевые элементы документации проекта:
 
 [Ссылка на ТЗ](https://github.com/PayMasterBot/Documentation/wiki/ТЗ)
+
+[Ссылка на таблицу рисков](https://github.com/PayMasterBot/Documentation/wiki/Таблица-рисков)
