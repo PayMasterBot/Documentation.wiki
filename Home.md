@@ -4,3 +4,5 @@
 [Ссылка на ТЗ](https://github.com/PayMasterBot/Documentation/wiki/ТЗ)
 
 [Ссылка на таблицу рисков](https://github.com/PayMasterBot/Documentation/wiki/Таблица-рисков)
+
+[Ссылка на PERT диаграмму](https://github.com/PayMasterBot/Documentation/wiki/PERT-диаграмма)
