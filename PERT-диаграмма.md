@@ -1,0 +1,1 @@
+![](https://github.com/PayMasterBot/Documentation/blob/main/pert_diagram.svg)
