@@ -6,3 +6,5 @@
 [Ссылка на таблицу рисков](https://github.com/PayMasterBot/Documentation/wiki/Таблица-рисков)
 
 [Ссылка на PERT диаграмму](https://github.com/PayMasterBot/Documentation/wiki/PERT-диаграмма)
+
+[Ссылка на команду проекта](https://github.com/PayMasterBot/Documentation/wiki/Наша-команда)
