@@ -8,3 +8,5 @@
 [Ссылка на PERT диаграмму](https://github.com/PayMasterBot/Documentation/wiki/PERT-диаграмма)
 
 [Ссылка на команду проекта](https://github.com/PayMasterBot/Documentation/wiki/Наша-команда)
+
+[Ссылка на регламент кодирования](https://github.com/PayMasterBot/Documentation/wiki/Регламент-кодирования)
