@@ -10,3 +10,5 @@
 [Ссылка на команду проекта](https://github.com/PayMasterBot/Documentation/wiki/Наша-команда)
 
 [Ссылка на регламент кодирования](https://github.com/PayMasterBot/Documentation/wiki/Регламент-кодирования)
+
+[Ссылка на p3express](https://github.com/PayMasterBot/Documentation/wiki/p3express)
