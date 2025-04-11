@@ -12,3 +12,5 @@
 [Ссылка на регламент кодирования](https://github.com/PayMasterBot/Documentation/wiki/Регламент-кодирования)
 
 [Ссылка на p3express](https://github.com/PayMasterBot/Documentation/wiki/p3express)
+
+[Ссылка на 12 факторов](https://github.com/PayMasterBot/Documentation/wiki/12-факторов)
